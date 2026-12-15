@@ -35,15 +35,14 @@
 
 ## 📣 News
 
-`[2026.12]` &nbsp; Released the [RealRef-15](https://huggingface.co/datasets/Qinghua9/RefSift-GS-Data) real-world handheld dataset on Hugging Face.<br>
-`[2026.12]` &nbsp; [RefSift-GS](https://github.com/Tsinghua9/RefSift-GS) is accepted to **AAAI&nbsp;2027**.
+`[2026.12]` &nbsp; [RefSift-GS](https://tsinghua9.github.io/RefSift-GS/) was accepted to **AAAI&nbsp;2027**. We’ve released the [source code](https://github.com/Tsinghua9/RefSift-GS) and the [RealRef-15 dataset](https://huggingface.co/datasets/Qinghua9/RefSift-GS-Data).
 
 ## 📚 Publications
 
 **RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination**<br>
 **Qinghua Zhang**, Bing Li<sup>\*</sup>, Tong Jin, Haiguang Wang, Jingzheng Li, Sean Du, Wuqi Wang, Yunpeng Liu<br>
-*Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027*<br><!-- [arXiv](https://arxiv.org/abs/ARXIV_ID) · -->
-[GitHub](https://github.com/Tsinghua9/RefSift-GS)<!-- · [Project Page](https://tsinghua9.github.io/RefSift-GS/) --> · [Dataset](https://huggingface.co/datasets/Qinghua9/RefSift-GS-Data) &emsp; <sub>\* Corresponding author</sub>
+*Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027*<br>
+[arXiv](https://arxiv.org/abs/2612.21736) · [PDF](https://arxiv.org/pdf/2612.21736) · [Code](https://github.com/Tsinghua9/RefSift-GS) · [Project Page](https://tsinghua9.github.io/RefSift-GS/) · [Dataset](https://huggingface.co/datasets/Qinghua9/RefSift-GS-Data) &emsp; <sub>\*&nbsp;Corresponding&nbsp;author</sub>
 
 ## 🧰 Tech Stack
 
