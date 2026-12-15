@@ -18,28 +18,34 @@
   <!-- <a href="https://scholar.google.com/citations?user=SCHOLAR_ID"><img src="https://img.shields.io/badge/Google_Scholar-185FA6?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Google Scholar"></a> -->
 </p>
 
-## Research Interests
+<p align="center">
+  📧 <strong>Email</strong> &nbsp;·&nbsp; <a href="mailto:zhangqinghua@sia.cn">zhangqinghua@sia.cn</a>
+</p>
 
-- **3D / 4D Scene Reconstruction & Novel View Synthesis**<br>
-  Using 3D Gaussian Splatting to reconstruct 3D and 4D scenes in difficult lighting.
-- **Multimodal Large Language Models (MLLMs) & Video Understanding**<br>
-  Aligning language with visual evidence to ground reasoning in specific moments of long videos.
-- **Robust Perception & Spatial Intelligence**<br>
-  Inferring spatial structure from noisy real-world observations and imperfect reference images.
+## 🔭 Research Interests
 
-## News
+🧊 **3D / 4D Scene Reconstruction & Novel View Synthesis**<br>
+&emsp;&ensp;Using 3D Gaussian Splatting to reconstruct 3D and 4D scenes in difficult lighting.
+
+🧠 **Multimodal Large Language Models (MLLMs) & Video Understanding**<br>
+&emsp;&ensp;Aligning language with visual evidence to ground reasoning in specific moments of long videos.
+
+🧭 **Robust Perception & Spatial Intelligence**<br>
+&emsp;&ensp;Inferring spatial structure from noisy real-world observations and imperfect reference images.
+
+## 📣 News
 
 `[2026.12]` &nbsp; Released the [RealRef-15](https://huggingface.co/datasets/Qinghua9/RefSift-GS-Data) real-world handheld dataset on Hugging Face.<br>
 `[2026.12]` &nbsp; [RefSift-GS](https://github.com/Tsinghua9/RefSift-GS) is accepted to **AAAI&nbsp;2027**.
 
-## Publications
+## 📚 Publications
 
 **RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination**<br>
 **Qinghua Zhang**, Bing Li<sup>\*</sup>, Tong Jin, Haiguang Wang, Jingzheng Li, Sean Du, Wuqi Wang, Yunpeng Liu<br>
 *Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2027*<br><!-- [arXiv](https://arxiv.org/abs/ARXIV_ID) · -->
 [GitHub](https://github.com/Tsinghua9/RefSift-GS)<!-- · [Project Page](https://tsinghua9.github.io/RefSift-GS/) --> · [Dataset](https://huggingface.co/datasets/Qinghua9/RefSift-GS-Data) &emsp; <sub>\* Corresponding author</sub>
 
-## Tech Stack
+## 🧰 Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-384D63?style=flat&logo=python&logoColor=FFD866)
 ![PyTorch](https://img.shields.io/badge/PyTorch-384D63?style=flat&logo=pytorch&logoColor=FF8F78)
