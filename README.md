@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?color=79BBFF&amp;font=IBM+Plex+Mono&amp;weight=500&amp;size=18&amp;duration=3700&amp;pause=1250&amp;center=true&amp;vCenter=true&amp;width=416&amp;height=34&amp;lines=Ph.D.+Student+%C2%B7+UCAS+%26+SIA%2C+CAS;3DGS+%26+4DGS+for+Novel+View+Synthesis;MLLMs+%26+Video+Reasoning">
-    <img src="https://readme-typing-svg.demolab.com/?color=1766BA&amp;font=IBM+Plex+Mono&amp;weight=500&amp;size=18&amp;duration=3700&amp;pause=1250&amp;center=true&amp;vCenter=true&amp;width=416&amp;height=34&amp;lines=Ph.D.+Student+%C2%B7+UCAS+%26+SIA%2C+CAS;3DGS+%26+4DGS+for+Novel+View+Synthesis;MLLMs+%26+Video+Reasoning" alt="Ph.D. Student at UCAS and SIA, CAS · 3DGS and 4DGS · MLLMs and Video Reasoning">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?color=79BBFF&amp;font=IBM+Plex+Mono&amp;weight=500&amp;size=18&amp;duration=3700&amp;pause=1250&amp;center=true&amp;vCenter=true&amp;width=416&amp;height=34&amp;lines=Ph.D.+Student+%C2%B7+UCAS+%26+SIA%2C+CAS;3DGS+%26+4DGS+for+Novel+View+Synthesis">
+    <img src="https://readme-typing-svg.demolab.com/?color=1766BA&amp;font=IBM+Plex+Mono&amp;weight=500&amp;size=18&amp;duration=3700&amp;pause=1250&amp;center=true&amp;vCenter=true&amp;width=416&amp;height=34&amp;lines=Ph.D.+Student+%C2%B7+UCAS+%26+SIA%2C+CAS;3DGS+%26+4DGS+for+Novel+View+Synthesis" alt="Ph.D. Student at UCAS and SIA, CAS · 3DGS and 4DGS">
   </picture>
 </p>
 
@@ -19,6 +19,11 @@
 </p>
 
 <p align="center">
+  I’m always happy to exchange ideas and explore research collaborations.<br>
+  I’m also open to <strong>industry internships</strong>.
+</p>
+
+<p align="center">
   📧 <strong>Email</strong> &nbsp;·&nbsp; <a href="mailto:zhangqinghua@sia.cn">zhangqinghua@sia.cn</a>
 </p>
 
@@ -26,12 +31,6 @@
 
 🧊 **3D / 4D Scene Reconstruction & Novel View Synthesis**<br>
 &emsp;&ensp;Using 3D Gaussian Splatting to reconstruct 3D and 4D scenes in difficult lighting.
-
-🧠 **Multimodal Large Language Models (MLLMs) & Video Understanding**<br>
-&emsp;&ensp;Aligning language with visual evidence to ground reasoning in specific moments of long videos.
-
-🧭 **Robust Perception & Spatial Intelligence**<br>
-&emsp;&ensp;Inferring spatial structure from noisy real-world observations and imperfect reference images.
 
 ## 📣 News
 
@@ -50,6 +49,5 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-384D63?style=flat&logo=pytorch&logoColor=FF8F78)
 ![CUDA](https://img.shields.io/badge/CUDA-384D63?style=flat&logo=nvidia&logoColor=B6E96C)
 ![3DGS](https://img.shields.io/badge/3DGS-2466A6?style=flat)
-![MLLMs](https://img.shields.io/badge/MLLMs-2466A6?style=flat)
 ![Linux](https://img.shields.io/badge/Linux-384D63?style=flat&logo=linux&logoColor=FFD866)
 ![LaTeX](https://img.shields.io/badge/LaTeX-384D63?style=flat&logo=latex&logoColor=white)
